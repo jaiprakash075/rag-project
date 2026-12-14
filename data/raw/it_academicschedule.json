@@ -1,0 +1,28 @@
+{
+  "url": "https://departments.auegov.ac.in/it/academicschedule",
+  "title": "Information Technology",
+  "content": "[![Logo](https://departments.auegov.ac.in/public/assets/img/aulogo.png)](https://departments.auegov.ac.in/it)\n\n## Information Technology\n\n#### Anna University\n\n_[hodit@annauniv.edu](mailto:hodit@annauniv.edu)_ _[044 2251 6020/6021](tel:4422516312)_\n\n### Academic Schedule\n\n| B.Tech. - Full Time (Sem - 2) |\n| --- |\n| Commencement of Classes<br>20-01-2025 | Last working day<br>07-05-2025 | Prevention List<br>07-05-2025 | Commencement of End Semester<br>12-05-2025 |\n\n| B.Tech. - Full Time (Sem - 4) |\n| --- |\n| Commencement of Classes<br>06-01-2025 | Last working day<br>30-04-2025 | Prevention List<br>30-04-2025 | Commencement of End Semester<br>06-05-2025 |\n\n| B.Tech. - Full Time (Sem - 6) |\n| --- |\n| Commencement of Classes<br>06-01-2025 | Last working day<br>30-04-2025 | Prevention List<br>30-04-2025 | Commencement of End Semester<br>06-05-2025 |\n\n| B.Tech. - Full Time (Sem - 8) |\n| --- |\n| Commencement of Classes<br>06-01-2025 | Last working day<br>23-04-2025 | Prevention List<br>23-04-2025 | Commencement of End Semester<br>28-04-2025 |\n\n| M.Tech. - Full Time (Sem - 2) |\n| --- |\n| Commencement of Classes<br>06-01-2025 | Last working day<br>30-04-2025 | Prevention List<br>30-04-2025 | Commencement of End Semester<br>06-05-2025 |\n\n| M.Tech. - Full Time (Sem - 4) |\n| --- |\n| Commencement of Classes<br>06-01-2025 | Last working day<br>23-04-2025 | Prevention List<br>23-04-2025 | Commencement of End Semester<br>28-04-2025 |",
+  "char_count": 1441,
+  "scraped_at": "2026-12-02T14:29:18.266110+00:00",
+  "firecrawl_metadata": {
+    "title": "Information Technology",
+    "description": "Department",
+    "url": "https://departments.auegov.ac.in/it/academicschedule",
+    "language": "en",
+    "keywords": "Department",
+    "favicon": "https://departments.auegov.ac.in/public/assets/img/favicon.png",
+    "source_url": "https://departments.auegov.ac.in/it/academicschedule",
+    "status_code": 200,
+    "scrape_id": "01a23728-d58d-741e-94f6-1bf633a12eff",
+    "content_type": "text/html; charset=UTF-8",
+    "proxy_used": "basic",
+    "timezone": "America/New_York",
+    "cache_state": "miss",
+    "credits_used": 1,
+    "concurrency_limited": false,
+    "author": "Mohamed Rasik Farid",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "theme-color": "#27374D",
+    "indexId": "68be14fd-0601-44d9-a188-60c34e17b10b"
+  }
+}

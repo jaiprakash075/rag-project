@@ -1,0 +1,28 @@
+{
+  "url": "https://departments.auegov.ac.in/it/announcements",
+  "title": "Information Technology",
+  "content": "[![Logo](https://departments.auegov.ac.in/public/assets/img/aulogo.png)](https://departments.auegov.ac.in/it)\n\n## Information Technology\n\n#### Anna University\n\n_[hodit@annauniv.edu](mailto:hodit@annauniv.edu)_ _[044 2251 6020/6021](tel:4422516312)_\n\n### Announcements\n\n| Notifications |  |\n| --- | --- |\n| Fees portal is open for all UG/PG students of University Departments | [External link](https://www.auegov.ac.in/) |",
+  "char_count": 421,
+  "scraped_at": "2026-12-02T14:30:43.533711+00:00",
+  "firecrawl_metadata": {
+    "title": "Information Technology",
+    "description": "Department",
+    "url": "https://departments.auegov.ac.in/it/announcements",
+    "language": "en",
+    "keywords": "Department",
+    "favicon": "https://departments.auegov.ac.in/public/assets/img/favicon.png",
+    "source_url": "https://departments.auegov.ac.in/it/announcements",
+    "status_code": 200,
+    "scrape_id": "01a2372a-2753-7072-a317-8ec95dc4015c",
+    "content_type": "text/html; charset=UTF-8",
+    "proxy_used": "basic",
+    "timezone": "America/New_York",
+    "cache_state": "miss",
+    "credits_used": 1,
+    "concurrency_limited": false,
+    "author": "Mohamed Rasik Farid",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "theme-color": "#27374D",
+    "indexId": "125daf03-76fc-4ebe-a39b-2d08a8df70f8"
+  }
+}

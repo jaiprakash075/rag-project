@@ -1,0 +1,80 @@
+[
+  {
+    "url": "https://departments.auegov.ac.in/it",
+    "title": "Information Technology",
+    "char_count": 9923,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/coursesoffered",
+    "title": "Information Technology",
+    "char_count": 671,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_coursesoffered.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/academicschedule",
+    "title": "Information Technology",
+    "char_count": 1441,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_academicschedule.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/teaching",
+    "title": "Information Technology",
+    "char_count": 2265,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_teaching.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/nonteaching",
+    "title": "Information Technology",
+    "char_count": 1020,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_nonteaching.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/deptfacilities",
+    "title": "Information Technology",
+    "char_count": 5749,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_deptfacilities.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/studentsassociation",
+    "title": "Information Technology",
+    "char_count": 1013,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_studentsassociation.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/ugstudents",
+    "title": "Information Technology",
+    "char_count": 32200,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_ugstudents.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/phdawarded",
+    "title": "Information Technology",
+    "char_count": 3993,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_phdawarded.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/journals",
+    "title": "Information Technology",
+    "char_count": 14029,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_journals.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/conferences",
+    "title": "Information Technology",
+    "char_count": 9724,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_conferences.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/projects",
+    "title": "Information Technology",
+    "char_count": 6436,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_projects.json"
+  },
+  {
+    "url": "https://departments.auegov.ac.in/it/announcements",
+    "title": "Information Technology",
+    "char_count": 421,
+    "filepath": "J:\\Projects\\rag-chatbot\\data\\raw\\it_announcements.json"
+  }
+]

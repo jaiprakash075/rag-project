@@ -8,6 +8,7 @@
 # - Generate unique chunk IDs.
 # - Attach title and URL metadata.
 
+
 import json
 import re
 from pathlib import Path
@@ -23,9 +24,8 @@ from backend.app.config import (
 
 
 def preprocess_content(content: str) -> str:
-    """Clean extracted webpage text while preserving paragraph boundaries."""
+    """Clean unwanted whitespace while preserving legitimate repeated lines and structure."""
     cleaned_paragraphs = []
-    seen_paragraphs = set()
 
     for line in content.splitlines():
         paragraph = re.sub(r"\s+", " ", line).strip()
@@ -33,10 +33,6 @@ def preprocess_content(content: str) -> str:
         if not paragraph:
             continue
 
-        if paragraph in seen_paragraphs:
-            continue
-
-        seen_paragraphs.add(paragraph)
         cleaned_paragraphs.append(paragraph)
 
     return "\n\n".join(cleaned_paragraphs)
@@ -54,7 +50,7 @@ def split_into_chunks(
     splitter = RecursiveCharacterTextSplitter(
         chunk_size=chunk_size,
         chunk_overlap=overlap,
-        separators=["\n\n", "\n", ". ", "? ", "! ", " ", ""],
+        separators=["\n## ", "\n### ", "\n\n", "\n", ". ", "? ", "! ", " ", ""],
         length_function=len,
     )
 

@@ -268,17 +268,21 @@ def retrieve_chunks(
         if score > 0
     }
 
-    # ---------------------------------------------------------
-    # 3. EXACT-TERM MATCHING
+# ---------------------------------------------------------
+    # 3. EXACT-TERM & NUMERIC ID MATCHING
     # ---------------------------------------------------------
     meaningful_terms = get_meaningful_query_terms(question)
+    numeric_terms = [
+        term for term in meaningful_terms if any(ch.isdigit() for ch in term)
+    ]
 
     # ---------------------------------------------------------
     # 4. COMBINE THE SCORES
     # ---------------------------------------------------------
-    semantic_weight = 0.40
-    keyword_weight = 0.60
+    semantic_weight = 0.35
+    keyword_weight = 0.65
     exact_term_bonus = 0.30
+    numeric_id_bonus = 0.50
 
     hybrid_results = []
 
@@ -288,15 +292,20 @@ def retrieve_chunks(
         title = chunk["title"]
 
         content_tokens = set(
-            tokenize_text(f"{title} {content}")
+            tokenize_text(f"{title} {chunk['url']} {content}")
         )
 
-        all_query_terms_found = (
-            bool(meaningful_terms)
-            and all(
-                term in content_tokens
-                for term in meaningful_terms
+        if meaningful_terms:
+            matched_count = sum(
+                1 for term in meaningful_terms if term in content_tokens
             )
+            term_match_ratio = matched_count / len(meaningful_terms)
+        else:
+            term_match_ratio = 0.0
+
+        exact_term_match = term_match_ratio == 1.0
+        numeric_id_match = bool(numeric_terms) and any(
+            num_term in content_tokens for num_term in numeric_terms
         )
 
         semantic_score = semantic_similarity_by_id[chunk_id]
@@ -305,15 +314,14 @@ def retrieve_chunks(
         bm25_score = keyword_score_by_id[chunk_id]
         keyword_score_normalized = keyword_normalized[chunk_id]
 
-        exact_term_match = all_query_terms_found
-
         hybrid_score = (
             semantic_weight * semantic_score_normalized
             + keyword_weight * keyword_score_normalized
+            + exact_term_bonus * term_match_ratio
         )
 
-        if exact_term_match:
-            hybrid_score += exact_term_bonus
+        if numeric_id_match:
+            hybrid_score += numeric_id_bonus
 
         has_keyword_match = bm25_score > 0
         retrieval_method = (
@@ -335,6 +343,7 @@ def retrieve_chunks(
             "semantic_rank": semantic_ranks.get(chunk_id),
             "keyword_rank": keyword_ranks.get(chunk_id),
             "exact_term_match": exact_term_match,
+            "numeric_id_match": numeric_id_match,
             "hybrid_score": hybrid_score,
             "retrieval_method": retrieval_method,
         })

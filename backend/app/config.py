@@ -53,3 +53,28 @@ GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-pro-latest")
 REDIS_URL = os.getenv("REDIS_URL", "redis://localhost:6379/0")
 SEMANTIC_CACHE_THRESHOLD = float(os.getenv("SEMANTIC_CACHE_THRESHOLD", "0.90"))
 SEMANTIC_CACHE_TTL_SECONDS = int(os.getenv("SEMANTIC_CACHE_TTL_SECONDS", "86400"))
+
+#Firecrawl API Key
+# Firecrawl Settings
+FIRECRAWL_API_KEY = os.getenv("FIRECRAWL_API_KEY", "")
+FIRECRAWL_DELAY_SECONDS = float(os.getenv("FIRECRAWL_DELAY_SECONDS", "1.0"))
+MIN_CONTENT_CHARS = 40
+
+MANIFEST_FILE = RAW_DATA_DIR / "_manifest.json"
+
+TARGET_URLS = [
+    "https://departments.auegov.ac.in/it",
+    "https://departments.auegov.ac.in/it/coursesoffered",
+    "https://departments.auegov.ac.in/it/academicschedule",
+    "https://departments.auegov.ac.in/it/teaching",
+    "https://departments.auegov.ac.in/it/nonteaching",
+    "https://departments.auegov.ac.in/it/deptfacilities",
+    "https://departments.auegov.ac.in/it/studentsassociation",
+    "https://departments.auegov.ac.in/it/pgstudents",
+    "https://departments.auegov.ac.in/it/ugstudents",
+    "https://departments.auegov.ac.in/it/phdawarded",
+    "https://departments.auegov.ac.in/it/journals",
+    "https://departments.auegov.ac.in/it/conferences",
+    "https://departments.auegov.ac.in/it/projects",
+    "https://departments.auegov.ac.in/it/announcements",
+]
